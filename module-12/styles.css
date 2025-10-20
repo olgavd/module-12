@@ -1,0 +1,283 @@
+.reg-form {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+.fixed-container {
+    max-width: 1300px;
+    height: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #f6f7f9;
+    font-size: 20px;
+}
+
+header{
+    height: 100px;
+    padding: 0 40px;
+    margin-left: 2%;
+}
+
+header a {
+    margin-right: 20px;
+}
+
+header span {
+    margin-right: 10px;
+}
+
+header > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2%;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: row;
+}
+
+.header-left button {
+    padding: 10px 20px;
+    margin-left: 10px;
+}
+
+section {
+    padding: 40px;
+}
+
+.main-block {
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+}
+
+.main-block > div {
+    display: flex;
+    flex-direction: row;
+}
+
+.main-block p {
+    margin: 15px 0 15px 0;
+}
+
+.main-block p {
+    font-size: 75%;
+    width: 100%;
+    margin: 3% 0 3% 2%;
+}
+
+.main-block img {
+    width: 100%;
+}
+
+.man {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.man-element {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 260%;
+    margin: 0 0 0 2%;
+}
+
+h2 {
+    margin-bottom: 5%;
+    margin-left: 2%;
+}
+
+.services {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5%;
+}
+
+.services > div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-size: 70%;
+    margin: 0 2%;
+}
+
+.services img {
+    width: 50%;
+    margin-bottom: 8%;
+}
+
+.examples {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5%;
+}
+
+.examples > div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-size: 60%;
+    margin: 0 2%;
+}
+
+.examples img {
+    width: 100%;
+    margin-bottom: 8%;
+}
+
+.price {
+    background-color: #3f2aff;
+    color: white;
+}
+
+.price h2, p {
+    width: 50%;
+}
+
+.price p {
+    font-size: 13px;
+    margin: 5% 0 5% 2%;
+}
+
+.blocks {
+    margin-bottom: 1%;
+}
+
+.light-button {
+    border: 1px solid black;
+    background-color: transparent;
+    margin: 0 0 0 2%;
+}
+
+.dark-button {
+    background-color: #3f2aff;
+    border: 1px solid #3f2aff;
+    color: white;
+    margin: 0 0 0 2%;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 70%;
+}
+
+footer {
+    padding: 40px;
+    margin-left: 2%;
+}
+
+footer a, button {
+    margin-bottom: 5%;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-elements {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.footer-elements div {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.footer-elements img {
+    width: 5%;
+    margin: 4%;
+}
+
+.fb {
+    height: 18px;
+}
+
+.social-networks {
+    display: flex;
+    align-items: center;
+}
+
+.popup-container {
+    background-color: #000000bf;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup {
+    background-color: #f6f7f9;
+    width: 300px;
+    height: 300px;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.popup h2 {
+    margin-top: 15px;
+}
+
+.popup div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5%;
+    width: 100%;
+}
+
+.popup label {
+    margin: 0 2%;
+}
+
+.popup input {
+    width: 100%;
+    padding: 3%;
+    box-sizing: border-box;
+    margin-top: 1%;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+
+
+.popup button {
+    margin-top: 5%;
+}
+
+.popup input:focus {
+    outline: none;
+    border-color: #3f2aff;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
